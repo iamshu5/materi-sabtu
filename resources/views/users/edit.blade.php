@@ -15,7 +15,7 @@
     @endif
 
     <form method="POST" action="{{ route('users.update', $user) }}" class="space-y-4">
-        @csrf
+        {{-- @csrf --}}
         @method('PUT')
         <div>
             <label class="block text-sm font-medium mb-1">Nama</label>

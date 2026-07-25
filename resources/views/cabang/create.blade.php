@@ -15,7 +15,7 @@
     @endif
 
     <form method="POST" action="{{ route('cabang.store') }}" class="space-y-4">
-        @csrf
+        {{-- @csrf --}}
         <div>
             <label class="block text-sm font-medium mb-1">Nama Cabang</label>
             <input type="text" name="nama" value="{{ old('nama') }}" required class="w-full border rounded px-3 py-2 text-sm">

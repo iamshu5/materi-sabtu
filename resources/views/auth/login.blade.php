@@ -16,7 +16,7 @@
         @endif
 
         <form method="POST" action="{{ route('login.submit') }}" class="space-y-4">
-            @csrf
+            {{-- @csrf --}}
             <div>
                 <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
                 <input type="email" name="email" value="{{ old('email') }}" required autofocus class="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">

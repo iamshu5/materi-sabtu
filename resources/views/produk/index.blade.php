@@ -46,7 +46,7 @@
                     @endif
                     @if (auth()->user()->hasPermission('produk.delete'))
                     <form action="{{ route('produk.destroy', $produk) }}" method="POST" class="inline" onsubmit="return confirm('Hapus produk ini?')">
-                        @csrf @method('DELETE')
+                        {{-- @csrf @method('DELETE') --}}
                         <button class="text-red-600 hover:underline">Hapus</button>
                     </form>
                     @endif

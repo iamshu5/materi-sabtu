@@ -33,7 +33,7 @@
                 <td class="px-4 py-3 text-right space-x-2">
                     <a href="{{ route('cabang.edit', $cabang) }}" class="text-indigo-600 hover:underline">Edit</a>
                     <form action="{{ route('cabang.destroy', $cabang) }}" method="POST" class="inline" onsubmit="return confirm('Hapus cabang ini? Semua produk di cabang ini juga akan terhapus.')">
-                        @csrf @method('DELETE')
+                        {{-- @csrf @method('DELETE') --}}
                         <button class="text-red-600 hover:underline">Hapus</button>
                     </form>
                 </td>

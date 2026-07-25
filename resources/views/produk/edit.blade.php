@@ -15,7 +15,7 @@
     @endif
 
     <form method="POST" action="{{ route('produk.update', $produk) }}" class="space-y-4">
-        @csrf
+        {{-- @csrf --}}
         @method('PUT')
 
         <div>

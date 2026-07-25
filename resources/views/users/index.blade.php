@@ -32,7 +32,7 @@
                     <a href="{{ route('users.edit', $user) }}" class="text-indigo-600 hover:underline">Edit</a>
                     @if ($user->id !== auth()->id())
                     <form action="{{ route('users.destroy', $user) }}" method="POST" class="inline" onsubmit="return confirm('Hapus user ini?')">
-                        @csrf @method('DELETE')
+                        {{-- @csrf @method('DELETE') --}}
                         <button class="text-red-600 hover:underline">Hapus</button>
                     </form>
                     @endif

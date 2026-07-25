@@ -15,7 +15,7 @@
     @endif
 
     <form method="POST" action="{{ route('produk.store') }}" class="space-y-4">
-        @csrf
+        {{-- @csrf --}}
 
         <div>
             <label class="block text-sm font-medium mb-1">Kode Produk</label>

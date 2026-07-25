@@ -44,7 +44,7 @@
                     @endif
                 </div>
                 <form method="POST" action="{{ route('logout') }}">
-                    @csrf
+                    {{-- @csrf --}}
                     <button class="text-sm text-red-600 hover:underline">Logout</button>
                 </form>
             </header>
