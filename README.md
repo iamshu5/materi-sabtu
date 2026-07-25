@@ -64,7 +64,7 @@ Pake Soft Delete dari Laravel (SoftDeletes trait)
 
 Contoh: 
 // app/Models/Cabang.php
-use Illuminate\Database\Eloquent\SoftDeletes;
+<!-- use Illuminate\Database\Eloquent\SoftDeletes;
 
 class Cabang extends Model
 {
@@ -98,7 +98,8 @@ return new class extends Migration
     {
         Schema::dropIfExists('cabangs');
     }
-};
+}; -->
+
 
 Bikin halaman Trash/Recycle Bin buat restore data
 
